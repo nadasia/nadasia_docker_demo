@@ -21,3 +21,5 @@ app.get("/", function(req, res) {
 var server = app.listen(port, function() {
   console.log("The server is running on http://localhost:" + port);
 });
+
+process.on ( 'uncaughtException', () => console.log ( 'uncaughtException handled...' ) );
